@@ -72,6 +72,7 @@ Pod::Spec.new do |s|
     add_dependency(ss, "React-Fabric", :additional_framework_paths => [
       "react/renderer/components/view/platform/cxx",
     ])
+    add_dependency(ss, "React-cxxstableapi")
 
     ss.dependency "Yoga"
   end

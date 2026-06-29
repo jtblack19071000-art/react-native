@@ -75,6 +75,7 @@ Pod::Spec.new do |s|
   add_dependency(s, "React-RuntimeCore")
   add_dependency(s, "React-RuntimeApple")
   add_dependency(s, "React-Fabric", :additional_framework_paths => ["react/renderer/components/view/platform/cxx"])
+  add_dependency(s, "React-cxxstableapi")
   add_dependency(s, "React-graphics", :additional_framework_paths => ["react/renderer/graphics/platform/ios"])
   add_dependency(s, "React-utils")
   add_dependency(s, "React-debug")

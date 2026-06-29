@@ -46,6 +46,7 @@ Pod::Spec.new do |s|
   s.dependency "React-featureflags"
 
   add_dependency(s, "React-Fabric")
+  add_dependency(s, "React-cxxstableapi")
 
   depend_on_js_engine(s)
   add_rn_third_party_dependencies(s)
