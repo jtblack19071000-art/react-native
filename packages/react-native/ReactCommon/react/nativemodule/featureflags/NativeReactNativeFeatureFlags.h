@@ -4,7 +4,7 @@
  * This source code is licensed under the MIT license found in the
  * LICENSE file in the root directory of this source tree.
  *
- * @generated SignedSource<<12af4836b984b6a200176c14de523bce>>
+ * @generated SignedSource<<eb70a12ec2ce87596f00d2b342f39b4d>>
  */
 
 /**
@@ -119,6 +119,8 @@ class NativeReactNativeFeatureFlags
   bool enablePreparedTextLayout(jsi::Runtime& runtime);
 
   bool enablePropsUpdateReconciliationAndroid(jsi::Runtime& runtime);
+
+  bool enableResizeObserverByDefault(jsi::Runtime& runtime);
 
   bool enableRuntimeSchedulerQueueClearingOnError(jsi::Runtime& runtime);
 
