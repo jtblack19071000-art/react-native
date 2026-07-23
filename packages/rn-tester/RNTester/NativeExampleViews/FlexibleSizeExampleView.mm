@@ -10,9 +10,9 @@
 #import <React/RCTBridge.h>
 #import <React/RCTRootView.h>
 #import <React/RCTRootViewDelegate.h>
+#import <React/RCTUtils.h>
 #import <React/RCTViewManager.h>
-
-#import "AppDelegate.h"
+#import <RCTReactNativeFactory.h>
 
 @interface FlexibleSizeExampleViewManager : RCTViewManager
 
@@ -44,9 +44,9 @@ RCT_EXPORT_MODULE();
   if ((self = [super initWithFrame:frame])) {
     _sizeUpdated = NO;
 
-    AppDelegate *appDelegate = (AppDelegate *)[[UIApplication sharedApplication] delegate];
+    RCTReactNativeFactory *reactNativeFactory = RCTGetActiveReactNativeFactory();
 
-    _resizableRootView = (RCTRootView *)[appDelegate.reactNativeFactory.rootViewFactory
+    _resizableRootView = (RCTRootView *)[reactNativeFactory.rootViewFactory
         viewWithModuleName:@"RootViewSizeFlexibilityExampleApp"];
 
     [_resizableRootView setSizeFlexibility:RCTRootViewSizeFlexibilityHeight];

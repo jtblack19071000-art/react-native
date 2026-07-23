@@ -8,9 +8,9 @@
 #import "UpdatePropertiesExampleView.h"
 
 #import <React/RCTRootView.h>
+#import <React/RCTUtils.h>
 #import <React/RCTViewManager.h>
-
-#import "AppDelegate.h"
+#import <RCTReactNativeFactory.h>
 
 @interface UpdatePropertiesExampleViewManager : RCTViewManager
 
@@ -39,10 +39,10 @@ RCT_EXPORT_MODULE();
   if (self) {
     _beige = YES;
 
-    AppDelegate *appDelegate = (AppDelegate *)[[UIApplication sharedApplication] delegate];
+    RCTReactNativeFactory *reactNativeFactory = RCTGetActiveReactNativeFactory();
 
     _rootView =
-        (RCTRootView *)[appDelegate.reactNativeFactory.rootViewFactory viewWithModuleName:@"SetPropertiesExampleApp"
+        (RCTRootView *)[reactNativeFactory.rootViewFactory viewWithModuleName:@"SetPropertiesExampleApp"
                                                                         initialProperties:@{@"color" : @"beige"}];
 
     _button = [UIButton buttonWithType:UIButtonTypeRoundedRect];
