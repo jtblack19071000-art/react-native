@@ -172,6 +172,10 @@ val preparePrefab by
                           "../ReactCommon/react/renderer/components/view/",
                           "react/renderer/components/view/",
                       ),
+                      Pair(
+                          "../ReactCommon/react/renderer/components/view/React/",
+                          "React/",
+                      ),
                       Pair("../ReactCommon/react/renderer/components/view/platform/android/", ""),
                       // rrc_root
                       Pair(
@@ -190,6 +194,10 @@ val preparePrefab by
                       Pair(
                           "../ReactCommon/react/renderer/components/text/",
                           "react/renderer/components/text/",
+                      ),
+                      Pair(
+                          "../ReactCommon/react/renderer/components/text/React/",
+                          "React/",
                       ),
                       Pair(
                           "../ReactCommon/react/renderer/attributedstring",
