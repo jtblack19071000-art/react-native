@@ -71,6 +71,7 @@ Pod::Spec.new do |s|
     "react/renderer/components/view/platform/cxx",
     "react/renderer/imagemanager/platform/ios"
   ])
+  add_dependency(s, "React-cxxstableapi")
   add_dependency(s, "React-rendererdebug")
 
   depend_on_js_engine(s)
